@@ -1,0 +1,1215 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+<meta content="#fffdf8" name="theme-color">
+<meta content="web_standard" name="shell-type">
+<title>Kids Care Play School - Joyful Early Learning &amp; Daycare</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..900;1,6..12,300..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;family=Comic+Neue:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#e11d48",
+            "primary-container": "#ff6b6b",
+            "secondary": "#0284c7",
+            "secondary-container": "#38bdf8",
+            "tertiary": "#059669",
+            "tertiary-container": "#34d399",
+            "sunshine": "#f59e0b",
+            "sunshine-light": "#fef3c7",
+            "surface": "#ffffff",
+            "surface-container": "#fef9ee",
+            "surface-container-low": "#fffbf2",
+            "surface-container-high": "#fef0d6",
+            "surface-dim": "#fef3c7",
+            "on-surface": "#1e293b",
+            "on-surface-variant": "#475569",
+            "outline": "#cbd5e1",
+            "outline-variant": "#fed7aa"
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "xl": "1.75rem",
+            "2xl": "2.25rem",
+            "3xl": "3rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Nunito Sans", "sans-serif"],
+            "body-md": ["Nunito Sans", "sans-serif"],
+            "body-sm": ["Nunito Sans", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "label-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "playful": ["Comic Neue", "Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    @layer base {
+      html, body { margin: 0; padding: 0; scroll-behavior: smooth; }
+      ::-webkit-scrollbar { display: none; }
+    }
+    @keyframes marqueeTicker {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: inline-flex;
+      white-space: nowrap;
+      animation: marqueeTicker 24s linear infinite;
+    }
+    .wiggle-hover:hover {
+      animation: wiggle 0.5s ease-in-out;
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(-4deg); }
+      75% { transform: rotate(4deg); }
+    }
+    .cloud-scallop {
+      background: radial-gradient(circle at 10px -5px, transparent 12px, #fffbf2 13px);
+      background-size: 24px 20px;
+    }
+
+    /* ===== RESPONSIVE / ALL-DEVICE FIXES ===== */
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-x: hidden; }
+    body { min-height: 100vh; min-height: 100dvh; -webkit-tap-highlight-color: transparent; }
+    img, svg, video { max-width: 100%; }
+    /* header stays below the notch on iPhone */
+    header.sticky { padding-top: env(safe-area-inset-top, 0px); }
+    /* anchor links should not hide under the sticky header */
+    [id] { scroll-margin-top: 84px; }
+    /* iPhone/iPad Safari zooms the page when an input font is < 16px. Keep 16px on touch screens */
+    @media (max-width: 1023px) {
+      input, select, textarea { font-size: 16px !important; }
+    }
+    /* make tap targets comfortable on touch devices */
+    @media (hover: none) and (pointer: coarse) {
+      a, button, select, input { touch-action: manipulation; }
+      .wiggle-hover:hover { animation: none; }
+    }
+    /* mobile menu drawer */
+    #mobile-menu { max-height: 0; opacity: 0; overflow: hidden; transition: max-height .35s ease, opacity .25s ease; }
+    #mobile-menu.open { max-height: 80vh; opacity: 1; overflow-y: auto; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-[#fffdf8] font-body-md text-on-surface antialiased overflow-x-hidden selection:bg-amber-200 selection:text-amber-900">
+<!-- 1. TOP NOTICE & TICKER / MARQUEE BAR -->
+
+<!-- 2. HEADER: AUTHENTIC PRESCHOOL BRANDING & NAVIGATION -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-[0_4px_20px_rgba(245,158,11,0.12)] border-b border-amber-100">
+<div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
+<!-- Brand Logo & Motto -->
+<a class="flex items-center gap-2 sm:gap-3 min-w-0 group" href="#">
+<div class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 rounded-2xl bg-gradient-to-tr from-amber-400 via-rose-400 to-sky-400 p-1 shadow-md group-hover:rotate-6 transition-transform">
+<div class="w-full h-full bg-white rounded-xl flex items-center justify-center font-playful font-black text-rose-500 text-2xl tracking-tight">
+            KC
+          </div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1">
+<span class="font-extrabold text-xl sm:text-2xl md:text-3xl tracking-tight text-rose-600 font-playful">Kids</span>
+<span class="font-extrabold text-xl sm:text-2xl md:text-3xl tracking-tight text-amber-500 font-playful">Care</span>
+</div>
+<span class="text-[10px] md:text-[11px] font-black uppercase tracking-widest text-sky-700 -mt-1 flex items-center gap-1">
+<span class="">Play School</span>
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 hidden sm:inline-block"></span>
+<span class="text-emerald-700 hidden sm:inline">Daycare &amp; Activity</span>
+</span>
+</div>
+</a>
+<!-- Quick Contact Snippet (Indian Preschool Style) -->
+
+<!-- Main Navigation Menu -->
+<nav class="hidden lg:flex items-center gap-1 lg:gap-2 flex-1 justify-center">
+<a class="px-3 py-2 rounded-full font-bold text-sm text-rose-600 bg-rose-50" href="#">Home</a>
+<a class="px-3 py-2 rounded-full font-bold text-sm text-stone-700 hover:text-amber-600 hover:bg-amber-50 transition-colors" href="#about">About Us</a>
+<!-- Dropdown trigger for programs -->
+<a class="px-3 py-2 rounded-full font-bold text-sm text-stone-700 hover:text-emerald-600 hover:bg-emerald-50 transition-colors flex items-center gap-1" href="#programs">
+          Programs
+          <span class="material-symbols-outlined text-[16px]">expand_more</span>
+</a>
+<a class="px-3 py-2 rounded-full font-bold text-sm text-stone-700 hover:text-sky-600 hover:bg-sky-50 transition-colors" href="#features">Why Kids Care</a>
+<a class="px-3 py-2 rounded-full font-bold text-sm text-stone-700 hover:text-purple-600 hover:bg-purple-50 transition-colors" href="#gallery">Glimpses of Joy</a>
+<a class="px-3 py-2 rounded-full font-bold text-sm text-stone-700 hover:text-teal-600 hover:bg-teal-50 transition-colors" href="#parent-corner">Parent Corner</a>
+</nav>
+<!-- Action Buttons -->
+<div class="flex items-center gap-2 shrink-0">
+
+<a class="inline-flex items-center gap-1.5 px-3.5 sm:px-5 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-amber-500 hover:from-rose-600 hover:to-orange-500 text-white font-extrabold text-xs md:text-sm shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0" href="#admission-form">
+<span class="material-symbols-outlined text-[18px] hidden min-[400px]:inline">edit_note</span>
+<span class="hidden sm:inline">Admission Enquiry</span>
+<span class="sm:hidden">Enquire</span>
+</a>
+<!-- Hamburger (phone + iPad portrait) -->
+<button aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu" class="lg:hidden w-10 h-10 rounded-full bg-amber-50 border border-amber-200 text-stone-800 flex items-center justify-center active:scale-95 transition" id="menu-btn" type="button">
+<span class="material-symbols-outlined text-[24px]" id="menu-icon">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile / tablet menu -->
+<div class="lg:hidden bg-white/95 border-t border-amber-100" id="mobile-menu">
+<nav class="max-w-7xl mx-auto px-4 sm:px-6 py-3 grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+<a class="px-4 py-3 rounded-2xl font-bold text-sm text-rose-600 bg-rose-50" href="#">🏠 Home</a>
+<a class="px-4 py-3 rounded-2xl font-bold text-sm text-stone-700 hover:bg-amber-50" href="#about">🧸 About Us</a>
+<a class="px-4 py-3 rounded-2xl font-bold text-sm text-stone-700 hover:bg-emerald-50" href="#programs">🎒 Programs</a>
+<a class="px-4 py-3 rounded-2xl font-bold text-sm text-stone-700 hover:bg-sky-50" href="#features">🛡️ Why Kids Care</a>
+<a class="px-4 py-3 rounded-2xl font-bold text-sm text-stone-700 hover:bg-purple-50" href="#gallery">📸 Glimpses of Joy</a>
+<a class="px-4 py-3 rounded-2xl font-bold text-sm text-stone-700 hover:bg-teal-50" href="#parent-corner">👨‍👩‍👧 Parent Corner</a>
+</nav>
+</div>
+</header>
+<!-- 3. HERO SECTION WITH AUTHENTIC PRESCHOOL FLAVOR & MASCOT ANIMATION -->
+<section class="relative bg-gradient-to-b from-amber-50/70 via-[#fff8eb] to-white pt-6 pb-12 md:pb-16 overflow-hidden border-b border-amber-100">
+<!-- Decorative Floating Preschool Shapes -->
+<div class="absolute -top-10 -left-10 w-44 h-44 rounded-full bg-rose-200/40 blur-2xl pointer-events-none"></div>
+<div class="absolute top-1/2 -right-16 w-60 h-60 rounded-full bg-amber-200/50 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-4 left-1/3 w-52 h-52 rounded-full bg-sky-200/40 blur-2xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+<!-- Badge Strip -->
+<div class="flex flex-wrap items-center justify-center md:justify-start gap-2 mb-4">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-rose-100 text-rose-800 font-black text-xs border border-rose-200 shadow-sm">
+          🏆 India's Most Loved Preschool Chain
+        </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs border border-emerald-200 shadow-sm">
+          🎈 Pentemind Play-Way Curriculum
+        </span>
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-sky-100 text-sky-800 font-bold text-xs border border-sky-200 shadow-sm">
+          🛡️ Safe, Child-Friendly &amp; CCTV Secured
+        </span>
+</div>
+<!-- Main Hero 2-Column Content + Form Card -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Hero Text & Mascot Area (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-4">
+<div class="inline-block">
+<!-- Colorful Preschool Alphabet Badges Header -->
+<div class="flex items-center gap-1 mb-2">
+<span class="w-8 h-8 rounded-lg bg-rose-500 text-white font-playful font-black flex items-center justify-center text-lg shadow-sm transform -rotate-3">W</span>
+<span class="w-8 h-8 rounded-lg bg-amber-500 text-white font-playful font-black flex items-center justify-center text-lg shadow-sm transform rotate-3">E</span>
+<span class="w-8 h-8 rounded-lg bg-emerald-500 text-white font-playful font-black flex items-center justify-center text-lg shadow-sm transform -rotate-2">L</span>
+<span class="w-8 h-8 rounded-lg bg-sky-500 text-white font-playful font-black flex items-center justify-center text-lg shadow-sm transform rotate-2">C</span>
+<span class="w-8 h-8 rounded-lg bg-purple-500 text-white font-playful font-black flex items-center justify-center text-lg shadow-sm transform -rotate-3">O</span>
+<span class="w-8 h-8 rounded-lg bg-orange-500 text-white font-playful font-black flex items-center justify-center text-lg shadow-sm transform rotate-1">M</span>
+<span class="w-8 h-8 rounded-lg bg-rose-400 text-white font-playful font-black flex items-center justify-center text-lg shadow-sm transform -rotate-2">E</span>
+</div>
+<h1 class="text-[28px] sm:text-4xl lg:text-5xl font-black text-stone-900 tracking-tight leading-[1.15]">
+              Welcome to <span class="text-rose-600 font-playful">Kids Care</span> Play School —
+              <span class="bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 bg-clip-text text-transparent">Where Learning is Fun &amp; Joyful! 🌈</span>
+</h1>
+</div>
+<p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-2xl font-body-lg">
+            Empowering curious toddlers &amp; preschoolers (Ages 1.5 to 6 years) with holistic early-learning, warm caring teachers, experiential learning corners, stage confidence, and joyful friendships.
+          </p>
+<!-- Quick Action Buttons -->
+<div class="flex flex-wrap items-center gap-3 pt-1">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-rose-500 hover:bg-rose-600 text-white font-extrabold text-sm md:text-base shadow-lg shadow-rose-500/25 transition-all transform hover:-translate-y-0.5" href="#admission-form">
+<span class="">🎓 Enquire for Admission</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white hover:bg-amber-50 text-amber-800 font-bold text-sm md:text-base border-2 border-amber-300 shadow-sm transition-all" href="#virtual-tour">
+<span class="material-symbols-outlined text-amber-600 text-[20px]">videocam</span>
+<span class="">🏫 Virtual Campus Tour</span>
+</a>
+</div>
+<!-- EMBEDDED MASCOT ANIMATION: Panda, Tiger Cub with Slate & Giraffe -->
+<div class="mt-4 rounded-3xl bg-white p-3 shadow-lg border-2 border-amber-200 overflow-hidden relative group">
+<div class="flex flex-wrap items-center justify-between gap-2 px-3 py-1.5 mb-1 bg-amber-50 rounded-2xl border border-amber-100">
+<div class="flex items-center gap-2">
+<span class="text-lg">🎈</span>
+<span class="font-extrabold text-xs sm:text-sm text-stone-800">Meet Our Joyful Campus Friends: Barnaby Panda, Tejas Tiger &amp; Gappu Giraffe!</span>
+</div>
+<span class="text-[11px] font-bold text-rose-600 bg-white px-2 py-0.5 rounded-full border border-rose-200">Interactive Mascot Club</span>
+</div>
+<div class="w-full aspect-[850/420] flex items-center justify-center bg-gradient-to-b from-sky-50 to-emerald-50 rounded-2xl overflow-hidden">
+<!-- STITCH_SVG_START:ANIMATION_13 class="w-full h-full object-contain" --><div class="w-full h-full object-contain" id="animated-svg-ANIMATION_13" style="display:block;"><svg class="w-full h-full select-none" height="100%" viewBox="0 0 850 420" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="cloudGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#ffffff"></stop>
+<stop offset="100%" stop-color="#e0f2fe"></stop>
+</linearGradient>
+<linearGradient id="hillGrad1" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#86efac"></stop>
+<stop offset="100%" stop-color="#22c55e"></stop>
+</linearGradient>
+<linearGradient id="hillGrad2" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#4ade80"></stop>
+<stop offset="100%" stop-color="#16a34a"></stop>
+</linearGradient>
+<filter height="120%" id="softShadow" width="120%" x="-10%" y="-10%">
+<feDropShadow dx="0" dy="4" flood-color="#0f172a" flood-opacity="0.12" stdDeviation="4"></feDropShadow>
+</filter>
+<style>
+      @keyframes floatPanda {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-8px) rotate(-1.5deg); }
+      }
+      @keyframes waveHand {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(22deg); }
+        75% { transform: rotate(-10deg); }
+      }
+      @keyframes blinkPanda {
+        0%, 92%, 100% { transform: scaleY(1); }
+        96% { transform: scaleY(0.1); }
+      }
+      @keyframes bounceBall {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-30px) rotate(180deg); }
+      }
+      @keyframes bobTiger {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-7px) rotate(2deg); }
+      }
+      @keyframes wagTail {
+        0%, 100% { transform: rotate(-8deg); }
+        50% { transform: rotate(18deg); }
+      }
+      @keyframes giraffeChew {
+        0%, 100% { transform: rotate(0deg); }
+        50% { transform: rotate(-3deg) translateY(-2px); }
+      }
+      @keyframes spinSun {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes floatBalloon {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-12px) rotate(4deg); }
+      }
+      .anim-panda { animation: floatPanda 4s ease-in-out infinite; transform-origin: 390px 280px; }
+      .anim-hand { animation: waveHand 2s ease-in-out infinite; transform-origin: 435px 230px; }
+      .anim-eyes { animation: blinkPanda 3.5s infinite; transform-origin: center; }
+      .anim-ball { animation: bounceBall 2.2s cubic-bezier(0.28, 0.84, 0.42, 1) infinite; transform-origin: 260px 320px; }
+      .anim-tiger { animation: bobTiger 3.6s ease-in-out infinite; transform-origin: 190px 290px; }
+      .anim-tail { animation: wagTail 1.8s ease-in-out infinite; transform-origin: 130px 310px; }
+      .anim-giraffe { animation: giraffeChew 4.2s ease-in-out infinite; transform-origin: 620px 240px; }
+      .anim-sun { animation: spinSun 30s linear infinite; transform-origin: 750px 70px; }
+      .anim-balloon { animation: floatBalloon 3s ease-in-out infinite; transform-origin: 520px 140px; }
+    </style>
+</defs>
+<!-- Rolling Hills Background -->
+<path d="M -50 360 Q 200 280 450 330 T 900 310 L 900 450 L -50 450 Z" fill="url(#hillGrad1)" opacity="0.6"></path>
+<path d="M -50 370 Q 220 310 520 350 T 900 340 L 900 450 L -50 450 Z" fill="url(#hillGrad2)"></path>
+<!-- Smiling Sun -->
+<g class="anim-sun">
+<g stroke="#f59e0b" stroke-linecap="round" stroke-width="4">
+<line x1="750" x2="750" y1="20" y2="5"></line>
+<line x1="750" x2="750" y1="120" y2="135"></line>
+<line x1="700" x2="685" y1="70" y2="70"></line>
+<line x1="800" x2="815" y1="70" y2="70"></line>
+<line x1="715" x2="704" y1="35" y2="24"></line>
+<line x1="785" x2="796" y1="105" y2="116"></line>
+<line x1="715" x2="704" y1="105" y2="116"></line>
+<line x1="785" x2="796" y1="35" y2="24"></line>
+</g>
+<circle cx="750" cy="70" fill="#fde047" r="30" stroke="#f59e0b" stroke-width="3"></circle>
+</g>
+<!-- Sun Face (static so rays rotate around it) -->
+<g>
+<circle cx="741" cy="67" fill="#78350f" r="3.5"></circle>
+<circle cx="759" cy="67" fill="#78350f" r="3.5"></circle>
+<ellipse cx="734" cy="74" fill="#f87171" opacity="0.7" rx="4" ry="2.5"></ellipse>
+<ellipse cx="766" cy="74" fill="#f87171" opacity="0.7" rx="4" ry="2.5"></ellipse>
+<path d="M 744 75 Q 750 82 756 75" fill="none" stroke="#78350f" stroke-linecap="round" stroke-width="2.5"></path>
+</g>
+<!-- Fluffy Cloud with Little Birds -->
+<g filter="url(#softShadow)">
+<path d="M 60 90 Q 75 60 110 65 Q 140 50 170 70 Q 205 65 215 95 Q 225 125 190 130 L 80 130 Q 50 120 60 90 Z" fill="url(#cloudGrad)"></path>
+<!-- Cute little cloud smiley -->
+<circle cx="125" cy="95" fill="#64748b" r="2.5"></circle>
+<circle cx="145" cy="95" fill="#64748b" r="2.5"></circle>
+<path d="M 131 101 Q 135 106 139 101" fill="none" stroke="#64748b" stroke-linecap="round" stroke-width="2"></path>
+</g>
+<!-- Colorful Floating Alphabet Bunting Garland -->
+<g>
+<path d="M 40 40 Q 220 90 400 45 T 760 50" fill="none" stroke="#94a3b8" stroke-dasharray="4,4" stroke-width="2"></path>
+<!-- Pennants: K, I, D, Z, E, E style preschool letters -->
+<polygon fill="#ef4444" filter="url(#softShadow)" points="90,52 115,52 102,80"></polygon>
+<text fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="900" text-anchor="middle" x="102" y="68">A</text>
+<polygon fill="#f59e0b" filter="url(#softShadow)" points="150,62 175,62 162,90"></polygon>
+<text fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="900" text-anchor="middle" x="162" y="78">B</text>
+<polygon fill="#10b981" filter="url(#softShadow)" points="210,68 235,68 222,96"></polygon>
+<text fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="900" text-anchor="middle" x="222" y="84">C</text>
+<polygon fill="#06b6d4" filter="url(#softShadow)" points="270,66 295,66 282,94"></polygon>
+<text fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="900" text-anchor="middle" x="282" y="82">1</text>
+<polygon fill="#8b5cf6" filter="url(#softShadow)" points="330,58 355,58 342,86"></polygon>
+<text fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="900" text-anchor="middle" x="342" y="74">2</text>
+<polygon fill="#ec4899" filter="url(#softShadow)" points="390,46 415,46 402,74"></polygon>
+<text fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="900" text-anchor="middle" x="402" y="62">★</text>
+</g>
+<!-- ==================== CHARACTER 1: TIGER CUB (STUDENT WITH SLATE) ==================== -->
+<g class="anim-tiger">
+<!-- Tail -->
+<path class="anim-tail" d="M 135 315 Q 105 310 110 280 Q 115 270 125 275" fill="none" stroke="#f97316" stroke-linecap="round" stroke-width="12"></path>
+<!-- Feet -->
+<ellipse cx="160" cy="355" fill="#ea580c" rx="18" ry="10"></ellipse>
+<ellipse cx="205" cy="355" fill="#ea580c" rx="18" ry="10"></ellipse>
+<!-- Body in Preschool Dungarees -->
+<ellipse cx="185" cy="305" fill="#fb923c" rx="36" ry="42"></ellipse>
+<path d="M 155 300 Q 185 310 215 300 L 218 348 Q 185 358 152 348 Z" fill="#3b82f6"></path> <!-- Blue dungaree pants -->
+<rect fill="#2563eb" height="28" rx="4" width="10" x="165" y="280"></rect>
+<rect fill="#2563eb" height="28" rx="4" width="10" x="195" y="280"></rect>
+<circle cx="170" cy="305" fill="#fde047" r="3.5"></circle>
+<circle cx="200" cy="305" fill="#fde047" r="3.5"></circle>
+<!-- Tiger Head -->
+<!-- Ears -->
+<circle cx="152" cy="215" fill="#ea580c" r="16"></circle>
+<circle cx="152" cy="215" fill="#fed7aa" r="9"></circle>
+<circle cx="218" cy="215" fill="#ea580c" r="16"></circle>
+<circle cx="218" cy="215" fill="#fed7aa" r="9"></circle>
+<!-- Face -->
+<ellipse cx="185" cy="235" fill="#fb923c" rx="40" ry="34"></ellipse>
+<!-- Stripes -->
+<polygon fill="#7c2d12" points="185,205 180,218 190,218"></polygon>
+<polygon fill="#7c2d12" points="172,208 170,218 177,218"></polygon>
+<polygon fill="#7c2d12" points="198,208 193,218 200,218"></polygon>
+<polygon fill="#7c2d12" points="146,230 156,233 148,238"></polygon>
+<polygon fill="#7c2d12" points="224,230 214,233 222,238"></polygon>
+<!-- Cheeks & Snout -->
+<ellipse cx="185" cy="246" fill="#ffedd5" rx="20" ry="14"></ellipse>
+<circle cx="160" cy="245" fill="#f87171" opacity="0.6" r="6"></circle>
+<circle cx="210" cy="245" fill="#f87171" opacity="0.6" r="6"></circle>
+<!-- Eyes -->
+<ellipse cx="172" cy="232" fill="#1e293b" rx="5" ry="6"></ellipse>
+<circle cx="174" cy="230" fill="#ffffff" r="2"></circle>
+<ellipse cx="198" cy="232" fill="#1e293b" rx="5" ry="6"></ellipse>
+<circle cx="200" cy="230" fill="#ffffff" r="2"></circle>
+<!-- Nose & Mouth -->
+<polygon fill="#dc2626" points="185,242 181,247 189,247"></polygon>
+<path d="M 185 247 L 185 252 M 180 252 Q 185 256 190 252" fill="none" stroke="#7c2d12" stroke-linecap="round" stroke-width="2"></path>
+<!-- School Slate Board in Hand -->
+<g transform="translate(195, 270) rotate(8)">
+<rect fill="#78350f" height="38" rx="5" stroke="#451a03" stroke-width="2" width="46" x="0" y="0"></rect>
+<rect fill="#1e293b" height="30" rx="3" width="38" x="4" y="4"></rect>
+<text fill="#fde047" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" text-anchor="middle" x="23" y="18">KIDS</text>
+<text fill="#38bdf8" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" text-anchor="middle" x="23" y="28">CARE</text>
+</g>
+<!-- Arms -->
+<ellipse cx="152" cy="295" fill="#fb923c" rx="10" ry="18" transform="rotate(15 152 295)"></ellipse>
+</g>
+<!-- ==================== BOUNCING PLAYGROUND BALL ==================== -->
+<g class="anim-ball">
+<circle cx="270" cy="335" fill="#ef4444" filter="url(#softShadow)" r="20"></circle>
+<path d="M 255 323 Q 270 335 285 323 Q 270 348 255 323 Z" fill="#3b82f6"></path>
+<path d="M 251 335 A 19 19 0 0 0 289 335 Z" fill="#fde047" opacity="0.8"></path>
+<circle cx="265" cy="328" fill="#ffffff" opacity="0.6" r="4"></circle>
+</g>
+<!-- ==================== CHARACTER 2: STAR STUDENT PANDA (MAIN MASCOT) ==================== -->
+<g class="anim-panda">
+<!-- Red School Backpack with Straps -->
+<rect fill="#dc2626" filter="url(#softShadow)" height="48" rx="8" width="30" x="345" y="240"></rect>
+<rect fill="#ef4444" height="15" rx="4" width="20" x="350" y="250"></rect>
+<path d="M 360 236 L 360 240" stroke="#991b1b" stroke-linecap="round" stroke-width="4"></path>
+<!-- Panda Feet in Yellow Preschool Shoes -->
+<ellipse cx="370" cy="358" fill="#1e293b" rx="20" ry="12"></ellipse>
+<ellipse cx="420" cy="358" fill="#1e293b" rx="20" ry="12"></ellipse>
+<rect fill="#eab308" height="8" rx="4" width="28" x="356" y="352"></rect>
+<rect fill="#eab308" height="8" rx="4" width="28" x="406" y="352"></rect>
+<!-- Panda Body -->
+<ellipse cx="395" cy="295" fill="#ffffff" rx="46" ry="50" stroke="#e2e8f0" stroke-width="2"></ellipse>
+<!-- Green & White Striped Preschool Uniform T-shirt -->
+<path d="M 355 270 Q 395 285 435 270 L 440 330 Q 395 345 350 330 Z" fill="#10b981"></path>
+<line stroke="#ffffff" stroke-width="5" x1="353" x2="437" y1="290" y2="290"></line>
+<line stroke="#ffffff" stroke-width="5" x1="351" x2="439" y1="310" y2="310"></line>
+<!-- Star Student Gold Medal Ribbon -->
+<path d="M 390 280 L 385 298 L 395 294 L 405 298 L 400 280 Z" fill="#ef4444"></path>
+<circle cx="395" cy="298" fill="#facc15" r="8" stroke="#eab308" stroke-width="1.5"></circle>
+<text fill="#78350f" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="900" text-anchor="middle" x="395" y="302">★</text>
+<!-- Panda Left Hand Holding Notebook -->
+<ellipse cx="355" cy="290" fill="#1e293b" rx="14" ry="10" transform="rotate(-20 355 290)"></ellipse>
+<rect fill="#38bdf8" height="28" rx="3" stroke="#0284c7" stroke-width="1.5" transform="rotate(-15 330 278)" width="22" x="330" y="278"></rect>
+<line stroke="#ffffff" stroke-width="2" x1="334" x2="346" y1="286" y2="283"></line>
+<line stroke="#ffffff" stroke-width="2" x1="335" x2="347" y1="292" y2="289"></line>
+<!-- Panda Head -->
+<!-- Black Ears with Pink Inner -->
+<circle cx="350" cy="188" fill="#1e293b" r="20"></circle>
+<circle cx="350" cy="188" fill="#f472b6" r="10"></circle>
+<circle cx="440" cy="188" fill="#1e293b" r="20"></circle>
+<circle cx="440" cy="188" fill="#f472b6" r="10"></circle>
+<!-- White Chubby Face -->
+<circle cx="395" cy="215" fill="#ffffff" filter="url(#softShadow)" r="48" stroke="#f1f5f9" stroke-width="2"></circle>
+<!-- Yellow Preschool Student Cap -->
+<ellipse cx="395" cy="172" fill="#facc15" rx="34" ry="12"></ellipse>
+<path d="M 365 172 Q 395 145 425 172 Z" fill="#eab308"></path>
+<circle cx="395" cy="148" fill="#ef4444" r="5"></circle>
+<path d="M 425 172 Q 442 178 448 186" fill="none" stroke="#ca8a04" stroke-linecap="round" stroke-width="4"></path>
+<!-- Characteristic Black Panda Eye Patches -->
+<g class="anim-eyes">
+<ellipse cx="374" cy="214" fill="#1e293b" rx="14" ry="18" transform="rotate(-15 374 214)"></ellipse>
+<circle cx="377" cy="212" fill="#ffffff" r="5"></circle>
+<circle cx="379" cy="210" fill="#0284c7" r="2"></circle>
+<circle cx="380" cy="209" fill="#ffffff" r="1"></circle>
+<ellipse cx="416" cy="214" fill="#1e293b" rx="14" ry="18" transform="rotate(15 416 214)"></ellipse>
+<circle cx="413" cy="212" fill="#ffffff" r="5"></circle>
+<circle cx="411" cy="210" fill="#0284c7" r="2"></circle>
+<circle cx="410" cy="209" fill="#ffffff" r="1"></circle>
+</g>
+<!-- Rosy Cheeks -->
+<ellipse cx="360" cy="232" fill="#fb7185" opacity="0.6" rx="9" ry="6"></ellipse>
+<ellipse cx="430" cy="232" fill="#fb7185" opacity="0.6" rx="9" ry="6"></ellipse>
+<!-- Cute Panda Snout -->
+<ellipse cx="395" cy="226" fill="#1e293b" rx="9" ry="6"></ellipse>
+<circle cx="393" cy="224" fill="#ffffff" r="1.5"></circle>
+<!-- Happy Smile -->
+<path d="M 395 232 L 395 237 M 387 237 Q 395 246 403 237" fill="none" stroke="#1e293b" stroke-linecap="round" stroke-width="2.5"></path>
+<!-- Waving Right Hand -->
+<g class="anim-hand">
+<ellipse cx="452" cy="245" fill="#1e293b" rx="13" ry="11"></ellipse>
+<circle cx="458" cy="238" fill="#f472b6" r="4"></circle>
+<circle cx="452" cy="235" fill="#f472b6" r="3"></circle>
+<circle cx="446" cy="238" fill="#f472b6" r="3"></circle>
+</g>
+</g>
+<!-- ==================== CHARACTER 3: TALL FRIENDLY GIRAFFE (WITH CRAYON) ==================== -->
+<g class="anim-giraffe">
+<!-- Long Giraffe Body & Neck -->
+<path d="M 600 370 Q 610 320 625 240 Q 635 180 645 120 L 675 130 Q 660 190 655 250 Q 650 320 670 370 Z" fill="#fde047"></path>
+<!-- Giraffe Spots -->
+<path d="M 640 150 Q 648 145 655 152 Q 652 165 642 160 Z" fill="#d97706"></path>
+<path d="M 632 195 Q 645 188 650 200 Q 642 212 630 205 Z" fill="#d97706"></path>
+<path d="M 638 245 Q 652 238 658 252 Q 646 265 635 258 Z" fill="#d97706"></path>
+<path d="M 625 295 Q 642 288 648 305 Q 638 318 620 310 Z" fill="#d97706"></path>
+<!-- Giraffe Mane -->
+<line stroke="#b45309" stroke-linecap="round" stroke-width="5" x1="660" x2="668" y1="135" y2="132"></line>
+<line stroke="#b45309" stroke-linecap="round" stroke-width="5" x1="656" x2="664" y1="155" y2="152"></line>
+<line stroke="#b45309" stroke-linecap="round" stroke-width="5" x1="653" x2="661" y1="175" y2="172"></line>
+<line stroke="#b45309" stroke-linecap="round" stroke-width="5" x1="650" x2="658" y1="195" y2="192"></line>
+<!-- Giraffe Head -->
+<g transform="translate(630, 80)">
+<!-- Horns (Ossicones) -->
+<line stroke="#ca8a04" stroke-linecap="round" stroke-width="4" x1="28" x2="25" y1="20" y2="5"></line>
+<circle cx="25" cy="4" fill="#78350f" r="5"></circle>
+<line stroke="#ca8a04" stroke-linecap="round" stroke-width="4" x1="42" x2="45" y1="22" y2="7"></line>
+<circle cx="45" cy="6" fill="#78350f" r="5"></circle>
+<!-- Ears -->
+<ellipse cx="14" cy="24" fill="#fde047" rx="10" ry="6" transform="rotate(-25 14 24)"></ellipse>
+<ellipse cx="14" cy="24" fill="#fed7aa" rx="6" ry="3" transform="rotate(-25 14 24)"></ellipse>
+<ellipse cx="54" cy="26" fill="#fde047" rx="10" ry="6" transform="rotate(25 54 26)"></ellipse>
+<ellipse cx="54" cy="26" fill="#fed7aa" rx="6" ry="3" transform="rotate(25 54 26)"></ellipse>
+<!-- Head Contour -->
+<ellipse cx="35" cy="38" fill="#fde047" rx="22" ry="24"></ellipse>
+<!-- Soft Muzzle -->
+<ellipse cx="35" cy="54" fill="#fef08a" rx="18" ry="14"></ellipse>
+<!-- Nostrils & Cheerful Mouth -->
+<circle cx="30" cy="52" fill="#78350f" r="2.5"></circle>
+<circle cx="40" cy="52" fill="#78350f" r="2.5"></circle>
+<path d="M 28 58 Q 35 64 42 58" fill="none" stroke="#78350f" stroke-linecap="round" stroke-width="2"></path>
+<!-- Eyes & Cheek blush -->
+<circle cx="26" cy="36" fill="#1e293b" r="4.5"></circle>
+<circle cx="28" cy="34" fill="#ffffff" r="1.5"></circle>
+<circle cx="44" cy="36" fill="#1e293b" r="4.5"></circle>
+<circle cx="46" cy="34" fill="#ffffff" r="1.5"></circle>
+<circle cx="18" cy="44" fill="#f87171" opacity="0.6" r="4.5"></circle>
+<circle cx="52" cy="44" fill="#f87171" opacity="0.6" r="4.5"></circle>
+<!-- Cute Round Spectacles (Smart Giraffe Student) -->
+<circle cx="26" cy="36" fill="none" r="9" stroke="#dc2626" stroke-width="2"></circle>
+<circle cx="44" cy="36" fill="none" r="9" stroke="#dc2626" stroke-width="2"></circle>
+<line stroke="#dc2626" stroke-width="2" x1="35" x2="35" y1="36" y2="36"></line>
+</g>
+<!-- Giant Red Crayon in Giraffe's Hoof -->
+<g transform="translate(585, 230) rotate(-35)">
+<rect fill="#ef4444" height="65" rx="2" width="14" x="0" y="0"></rect>
+<polygon fill="#dc2626" points="0,0 7,-16 14,0"></polygon>
+<rect fill="#1e293b" height="22" opacity="0.9" width="14" x="0" y="20"></rect>
+<text fill="#ffffff" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" font-weight="800" text-anchor="middle" x="7" y="34">CRAYON</text>
+</g>
+</g>
+<!-- ==================== PLAYFUL FLOATING BALLOON ==================== -->
+<g class="anim-balloon">
+<path d="M 520 180 Q 525 210 520 230" fill="none" stroke="#94a3b8" stroke-width="1.5"></path>
+<ellipse cx="520" cy="145" fill="#ec4899" filter="url(#softShadow)" rx="24" ry="30"></ellipse>
+<polygon fill="#db2777" points="516,175 524,175 520,180"></polygon>
+<ellipse cx="512" cy="135" fill="#ffffff" opacity="0.5" rx="6" ry="12" transform="rotate(-20 512 135)"></ellipse>
+</g>
+<!-- Foreground Flowers and Grass Tufts -->
+<g>
+<!-- Flower 1 -->
+<circle cx="80" cy="380" fill="#fde047" r="10"></circle>
+<circle cx="80" cy="380" fill="#ea580c" r="4"></circle>
+<!-- Flower 2 -->
+<circle cx="310" cy="388" fill="#f472b6" r="8"></circle>
+<circle cx="310" cy="388" fill="#ffffff" r="3.5"></circle>
+<!-- Flower 3 -->
+<circle cx="510" cy="385" fill="#38bdf8" r="9"></circle>
+<circle cx="510" cy="385" fill="#fde047" r="4"></circle>
+<!-- Flower 4 -->
+<circle cx="730" cy="382" fill="#ec4899" r="10"></circle>
+<circle cx="730" cy="382" fill="#facc15" r="4"></circle>
+</g>
+</svg></div><!-- STITCH_SVG_END:ANIMATION_13 -->
+</div>
+<div class="mt-2 flex flex-wrap items-center justify-center sm:justify-between gap-x-4 gap-y-1 text-[11px] text-stone-500 px-2 font-bold">
+<span class="">🎨 Fun Rhymes &amp; Storytelling</span>
+<span class="">🧩 Montessori Sensorial Discovery</span>
+<span class="">🌟 Stage Confidence Daily</span>
+</div>
+</div>
+</div>
+<!-- Right Side: AUTHENTIC ADMISSIONS QUICK ENQUIRY FORM CARD (5 Cols) -->
+<div class="lg:col-span-5 w-full max-w-2xl mx-auto lg:max-w-none" id="admission-form">
+<div class="rounded-3xl bg-white p-5 sm:p-7 shadow-2xl border-4 border-amber-400 relative">
+<!-- Cute Ribbon on Form -->
+<div class="absolute -top-3.5 right-6 px-4 py-1 rounded-full bg-rose-600 text-white font-black text-xs shadow-md uppercase tracking-wider flex items-center gap-1">
+<span class="">🔥 Seats Filling Fast!</span>
+</div>
+<div class="mb-4">
+<div class="inline-flex items-center gap-1 text-amber-600 font-extrabold text-xs uppercase tracking-wider mb-1">
+<span class="material-symbols-outlined text-[16px]">school</span> Admissions Open 2025–26
+              </div>
+<h2 class="text-2xl font-black text-stone-900 tracking-tight">Quick Admission Enquiry</h2>
+<p class="text-xs text-stone-500 mt-1">Fill the simple 1-minute form to schedule a campus walk &amp; receive curriculum kit fee structure.</p>
+</div>
+<!-- Form -->
+<form class="flex flex-col gap-3" onsubmit="event.preventDefault(); document.getElementById('enquiry-alert').classList.remove('hidden');">
+<div class="hidden p-3 rounded-2xl bg-emerald-50 border-2 border-emerald-400 text-emerald-900 text-xs font-bold flex items-center gap-2" id="enquiry-alert">
+<span class="material-symbols-outlined text-emerald-600 text-[20px]">check_circle</span>
+<span class="">Thank you! Center head will call within 2 hours to confirm your free trial pass.</span>
+</div>
+<!-- Child's Full Name -->
+<div>
+<label class="block text-xs font-black text-stone-800 mb-1">Child's Full Name *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-stone-400 text-[18px]">face</span>
+<input class="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none transition" placeholder="e.g. Aarav Sharma / Ananya Verma" required="" type="text">
+</div>
+</div>
+<!-- Child's Age / DOB & Class Select -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<div>
+<label class="block text-xs font-black text-stone-800 mb-1">Child's Age / DOB *</label>
+<input class="w-full px-3 py-2 text-xs sm:text-sm rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none transition" placeholder="e.g. 2.5 Years / 15-Jun-22" required="" type="text">
+</div>
+<div>
+<label class="block text-xs font-black text-stone-800 mb-1">Select Program *</label>
+<select class="w-full px-3 py-2 text-xs sm:text-sm rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none transition font-bold text-stone-800" required="">
+<option disabled="" selected="" value="">Choose Class</option>
+<option value="playgroup">Playgroup (1.5 - 2.5 yrs)</option>
+<option value="nursery">Nursery (2.5 - 3.5 yrs)</option>
+<option value="jr-kg">Junior KG (3.5 - 4.5 yrs)</option>
+<option value="sr-kg">Senior KG (4.5 - 6 yrs)</option>
+<option value="daycare">After-School Daycare Hub</option>
+</select>
+</div>
+</div>
+<!-- Parent Mobile Number -->
+<div>
+<label class="block text-xs font-black text-stone-800 mb-1">Parent's WhatsApp / Mobile Number *</label>
+<div class="relative">
+<span class="absolute left-3 top-2.5 text-xs font-black text-stone-500">+91</span>
+<input class="w-full pl-11 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none transition" pattern="[0-9]{10}" placeholder="98765 43210" required="" type="tel">
+</div>
+</div>
+<!-- Select Nearest Branch / City -->
+<div>
+<label class="block text-xs font-black text-stone-800 mb-1">Nearest City / Branch *</label>
+<select class="w-full px-3 py-2 text-xs sm:text-sm rounded-xl border border-stone-300 bg-stone-50 focus:bg-white focus:ring-2 focus:ring-amber-400 focus:border-amber-400 outline-none transition text-stone-800 font-medium" required="">
+<option disabled="" selected="" value="">Select Nearest Center</option>
+<option value="blr-koramangala">Bengaluru - Koramangala 4th Block</option>
+<option value="blr-indiranagar">Bengaluru - Indiranagar 100ft Rd</option>
+<option value="blr-whitefield">Bengaluru - Whitefield Palm Meadows</option>
+<option value="hyd-madhapur">Hyderabad - Madhapur / Hitec City</option>
+<option value="hyd-jubilee">Hyderabad - Jubilee Hills Rd 36</option>
+<option value="mum-andheri">Mumbai - Andheri West Lokhandwala</option>
+<option value="mum-powai">Mumbai - Powai Hiranandani</option>
+<option value="del-southdelhi">Delhi NCR - Greater Kailash II</option>
+<option value="del-gurgaon">Gurugram - Sector 54 Golf Course Rd</option>
+<option value="pune-kothrud">Pune - Kothrud / Baner</option>
+</select>
+</div>
+<!-- Submit Button -->
+<button class="mt-2 w-full py-3 rounded-2xl bg-gradient-to-r from-amber-500 via-orange-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 text-white font-black text-sm md:text-base shadow-md hover:shadow-xl transition-all transform hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span class="">Submit Admission Enquiry</span>
+</button>
+<div class="flex items-center justify-between text-[11px] text-stone-500 pt-1">
+<span class="flex items-center gap-1"><span class="text-emerald-600">✓</span> 100% Free Trial Pass</span>
+<span class="flex items-center gap-1"><span class="text-emerald-600">✓</span> No Spam Guarantee</span>
+<span class="flex items-center gap-1"><span class="text-emerald-600">✓</span> Instant WhatsApp PDF</span>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. STATS COUNTER STRIP (AUTHENTIC INDIAN PRESCHOOL STYLE) -->
+<section class="bg-white py-6 border-b border-amber-200 shadow-sm relative z-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+<!-- Stat 1 -->
+<div class="p-4 rounded-3xl bg-amber-50/80 border-2 border-amber-200 flex items-center gap-3.5 hover:shadow-md transition">
+<div class="w-12 h-12 rounded-2xl bg-amber-400 text-amber-950 flex items-center justify-center text-2xl shadow-sm shrink-0">
+            🌟
+          </div>
+<div>
+<div class="font-black text-xl md:text-2xl text-stone-900 font-headline-md">25,000+</div>
+<div class="text-xs font-bold text-amber-900">Happy Children Graduated</div>
+</div>
+</div>
+<!-- Stat 2 -->
+<div class="p-4 rounded-3xl bg-rose-50/80 border-2 border-rose-200 flex items-center gap-3.5 hover:shadow-md transition">
+<div class="w-12 h-12 rounded-2xl bg-rose-400 text-white flex items-center justify-center text-2xl shadow-sm shrink-0">
+            🏫
+          </div>
+<div>
+<div class="font-black text-xl md:text-2xl text-stone-900 font-headline-md">120+</div>
+<div class="text-xs font-bold text-rose-900">Centers Across 28 Cities</div>
+</div>
+</div>
+<!-- Stat 3 -->
+<div class="p-4 rounded-3xl bg-emerald-50/80 border-2 border-emerald-200 flex items-center gap-3.5 hover:shadow-md transition">
+<div class="w-12 h-12 rounded-2xl bg-emerald-400 text-white flex items-center justify-center text-2xl shadow-sm shrink-0">
+            👩‍🏫
+          </div>
+<div>
+<div class="font-black text-xl md:text-2xl text-stone-900 font-headline-md">1:8</div>
+<div class="text-xs font-bold text-emerald-900">Loving Teacher-Student Ratio</div>
+</div>
+</div>
+<!-- Stat 4 -->
+<div class="p-4 rounded-3xl bg-sky-50/80 border-2 border-sky-200 flex items-center gap-3.5 hover:shadow-md transition">
+<div class="w-12 h-12 rounded-2xl bg-sky-400 text-white flex items-center justify-center text-2xl shadow-sm shrink-0">
+            🎨
+          </div>
+<div>
+<div class="font-black text-xl md:text-2xl text-stone-900 font-headline-md">100%</div>
+<div class="text-xs font-bold text-sky-900">Montessori &amp; Play-Way Certified</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. 4 KEY CURRICULUM PROGRAMS (BACHPAN & KIDZEE STYLE) -->
+<section class="py-14 md:py-20 bg-[#fffdfa] relative" id="programs">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<!-- Section Header -->
+<div class="text-center max-w-3xl mx-auto mb-12">
+<span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-100 text-amber-900 font-black text-xs uppercase tracking-wider mb-2 border border-amber-300">
+          🌱 Age-Appropriate Learning Journeys
+        </span>
+<h2 class="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+          Nurturing Programs Designed for Every Phase
+        </h2>
+<p class="text-stone-600 text-sm sm:text-base mt-2 font-body-md">
+          Inspired by Pentemind &amp; Play-Way methodology to develop cognitive, social-emotional, physical, linguistic, and creative intelligences in every child.
+        </p>
+</div>
+<!-- 4 Program Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Program 1: Playgroup (Yellow Theme) -->
+<div class="rounded-3xl bg-white border-[3px] border-amber-300 hover:border-amber-400 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden group">
+<div class="p-5 sm:p-6 bg-gradient-to-b from-amber-100/70 to-white relative">
+<div class="flex items-center justify-between mb-3">
+<span class="px-3 py-1 rounded-full bg-amber-400 text-amber-950 font-black text-xs">
+                1.5 – 2.5 Yrs
+              </span>
+<div class="w-12 h-12 rounded-2xl bg-amber-200 border-2 border-amber-400 flex items-center justify-center text-2xl shadow-inner group-hover:scale-110 transition-transform">
+                🐼
+              </div>
+</div>
+<div class="text-xs font-black uppercase tracking-wider text-amber-700">Stage 01</div>
+<h3 class="text-2xl font-black text-stone-900 mt-0.5 font-playful">Playgroup</h3>
+<p class="text-xs text-stone-600 mt-2 font-medium">Gentle separation support, sensory stimulation, rhythmic nursery rhymes &amp; initial motor coordination.</p>
+</div>
+<div class="p-5 sm:p-6 pt-0 flex flex-col flex-1 justify-between">
+<ul class="space-y-2 text-xs text-stone-700 font-bold mb-5">
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-amber-400 text-white flex items-center justify-center text-[10px]">✓</span> Tactile &amp; messy sensory bins</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-amber-400 text-white flex items-center justify-center text-[10px]">✓</span> Musical balance &amp; rhymes</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-amber-400 text-white flex items-center justify-center text-[10px]">✓</span> Potty &amp; gentle routine training</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-amber-400 text-white flex items-center justify-center text-[10px]">✓</span> 1:4 Nanny &amp; Teacher pampering</li>
+</ul>
+<a class="block w-full py-3 rounded-2xl bg-amber-400 hover:bg-amber-500 text-amber-950 font-black text-xs text-center shadow-sm transition" href="#admission-form">
+              Enquire for Playgroup
+            </a>
+</div>
+</div>
+<!-- Program 2: Nursery (Coral Theme) -->
+<div class="rounded-3xl bg-white border-[3px] border-rose-300 hover:border-rose-400 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden group">
+<div class="p-5 sm:p-6 bg-gradient-to-b from-rose-100/70 to-white relative">
+<div class="flex items-center justify-between mb-3">
+<span class="px-3 py-1 rounded-full bg-rose-500 text-white font-black text-xs">
+                2.5 – 3.5 Yrs
+              </span>
+<div class="w-12 h-12 rounded-2xl bg-rose-200 border-2 border-rose-400 flex items-center justify-center text-2xl shadow-inner group-hover:scale-110 transition-transform">
+                🐰
+              </div>
+</div>
+<div class="text-xs font-black uppercase tracking-wider text-rose-600">Stage 02</div>
+<h3 class="text-2xl font-black text-stone-900 mt-0.5 font-playful">Nursery</h3>
+<p class="text-xs text-stone-600 mt-2 font-medium">Conversational expansion, phonics fun, colors &amp; shapes, clay sculpting, and cheerful cooperative playtime.</p>
+</div>
+<div class="p-5 sm:p-6 pt-0 flex flex-col flex-1 justify-between">
+<ul class="space-y-2 text-xs text-stone-700 font-bold mb-5">
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-rose-500 text-white flex items-center justify-center text-[10px]">✓</span> Early jolly phonics &amp; letters</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-rose-500 text-white flex items-center justify-center text-[10px]">✓</span> Color mixing &amp; clay modeling</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-rose-500 text-white flex items-center justify-center text-[10px]">✓</span> Daily dramatic puppet play</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-rose-500 text-white flex items-center justify-center text-[10px]">✓</span> Social sharing &amp; table manners</li>
+</ul>
+<a class="block w-full py-3 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white font-black text-xs text-center shadow-sm transition" href="#admission-form">
+              Enquire for Nursery
+            </a>
+</div>
+</div>
+<!-- Program 3: Junior KG (Mint Theme) -->
+<div class="rounded-3xl bg-white border-[3px] border-emerald-300 hover:border-emerald-400 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden group">
+<div class="p-5 sm:p-6 bg-gradient-to-b from-emerald-100/70 to-white relative">
+<div class="flex items-center justify-between mb-3">
+<span class="px-3 py-1 rounded-full bg-emerald-600 text-white font-black text-xs">
+                3.5 – 4.5 Yrs
+              </span>
+<div class="w-12 h-12 rounded-2xl bg-emerald-200 border-2 border-emerald-400 flex items-center justify-center text-2xl shadow-inner group-hover:scale-110 transition-transform">
+                🦒
+              </div>
+</div>
+<div class="text-xs font-black uppercase tracking-wider text-emerald-700">Stage 03</div>
+<h3 class="text-2xl font-black text-stone-900 mt-0.5 font-playful">Junior KG</h3>
+<p class="text-xs text-stone-600 mt-2 font-medium">Foundational handwriting, math puzzles, nature exploration labs, bilingual story building &amp; public speaking.</p>
+</div>
+<div class="p-5 sm:p-6 pt-0 flex flex-col flex-1 justify-between">
+<ul class="space-y-2 text-xs text-stone-700 font-bold mb-5">
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px]">✓</span> Number sequencing &amp; pre-math</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px]">✓</span> Botanical gardening &amp; insects</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px]">✓</span> Sight words &amp; cursive tracing</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[10px]">✓</span> Show-and-Tell stage mic talk</li>
+</ul>
+<a class="block w-full py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-black text-xs text-center shadow-sm transition" href="#admission-form">
+              Enquire for Jr. KG
+            </a>
+</div>
+</div>
+<!-- Program 4: Senior KG (Sky Blue Theme) -->
+<div class="rounded-3xl bg-white border-[3px] border-sky-300 hover:border-sky-400 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between overflow-hidden group">
+<div class="p-5 sm:p-6 bg-gradient-to-b from-sky-100/70 to-white relative">
+<div class="flex items-center justify-between mb-3">
+<span class="px-3 py-1 rounded-full bg-sky-600 text-white font-black text-xs">
+                4.5 – 6.0 Yrs
+              </span>
+<div class="w-12 h-12 rounded-2xl bg-sky-200 border-2 border-sky-400 flex items-center justify-center text-2xl shadow-inner group-hover:scale-110 transition-transform">
+                🦁
+              </div>
+</div>
+<div class="text-xs font-black uppercase tracking-wider text-sky-700">Stage 04</div>
+<h3 class="text-2xl font-black text-stone-900 mt-0.5 font-playful">Senior KG</h3>
+<p class="text-xs text-stone-600 mt-2 font-medium">Comprehensive school-readiness, fluent reader skills, STEM curiosity, critical thinking and school entrance mock interviews.</p>
+</div>
+<div class="p-5 sm:p-6 pt-0 flex flex-col flex-1 justify-between">
+<ul class="space-y-2 text-xs text-stone-700 font-bold mb-5">
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-sky-600 text-white flex items-center justify-center text-[10px]">✓</span> Formal grade 1 school entrance prep</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-sky-600 text-white flex items-center justify-center text-[10px]">✓</span> Independent reader chapter books</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-sky-600 text-white flex items-center justify-center text-[10px]">✓</span> Scientific inquiry experiments</li>
+<li class="flex items-center gap-2"><span class="w-4 h-4 rounded-full bg-sky-600 text-white flex items-center justify-center text-[10px]">✓</span> Coding logic &amp; team robotics kits</li>
+</ul>
+<a class="block w-full py-3 rounded-2xl bg-sky-500 hover:bg-sky-600 text-white font-black text-xs text-center shadow-sm transition" href="#admission-form">
+              Enquire for Sr. KG
+            </a>
+</div>
+</div>
+</div>
+<!-- Extra Daycare Banner -->
+<div class="mt-8 p-4 sm:p-6 rounded-3xl bg-gradient-to-r from-amber-400 via-orange-400 to-rose-400 text-stone-900 flex flex-col md:flex-row items-center justify-between gap-4 shadow-lg">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-2xl bg-white text-3xl flex items-center justify-center shadow-md shrink-0">
+            🍼
+          </div>
+<div>
+<h4 class="text-lg md:text-xl font-black text-stone-950 font-playful">Looking for Extended Daycare &amp; Activity Hub? (12 PM - 7 PM)</h4>
+<p class="text-xs sm:text-sm font-bold text-stone-900">Safe afternoon nap pods, healthy evening snacks, homework assistance &amp; joyful music classes for working parents.</p>
+</div>
+</div>
+<a class="px-6 py-2.5 rounded-full bg-stone-950 hover:bg-stone-800 text-white font-extrabold text-xs md:text-sm shadow-md transition shrink-0 w-full md:w-auto text-center" href="#admission-form">
+          Explore Daycare Facilities
+        </a>
+</div>
+</div>
+</section>
+<!-- 6. WHY PARENTS CHOOSE KIDS CARE PLAY SCHOOL (REAL PRESCHOOL FEATURES) -->
+<section class="py-14 md:py-20 bg-amber-50/50 border-y border-amber-200" id="features">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<!-- Heading -->
+<div class="text-center max-w-2xl mx-auto mb-12">
+<span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-rose-100 text-rose-800 font-black text-xs uppercase tracking-wider mb-2 border border-rose-300">
+          🧸 Child Safety &amp; Care First
+        </span>
+<h2 class="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+          Why Families Entrust Us with Their Little World
+        </h2>
+<p class="text-stone-600 text-sm sm:text-base mt-2">
+          From GPS-tracked school vans to nutritionist meals and live classroom CCTV, our centers are built like a loving second home.
+        </p>
+</div>
+<!-- 6 Feature Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Feature 1 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-sky-200 hover:border-sky-400 shadow-sm hover:shadow-lg transition flex items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[30px]">videocam</span>
+</div>
+<div>
+<h4 class="text-lg font-black text-stone-900">Live CCTV Parent Streaming</h4>
+<p class="text-xs text-stone-600 mt-1 leading-relaxed">
+              Enrolled parents get secure, password-protected app access to view real-time classroom, dining, and play area feeds during school hours.
+            </p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-emerald-200 hover:border-emerald-400 shadow-sm hover:shadow-lg transition flex items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[30px]">restaurant</span>
+</div>
+<div>
+<h4 class="text-lg font-black text-stone-900">Fresh Nutritious Warm Meals</h4>
+<p class="text-xs text-stone-600 mt-1 leading-relaxed">
+              Curated by pediatric nutritionists: hot khichdi, whole fruit platters, ragi idlis &amp; milk smoothies. 100% vegetarian, clean and hygienic.
+            </p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-rose-200 hover:border-rose-400 shadow-sm hover:shadow-lg transition flex items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[30px]">medical_services</span>
+</div>
+<div>
+<h4 class="text-lg font-black text-stone-900">Pediatric First Aid &amp; Nurse</h4>
+<p class="text-xs text-stone-600 mt-1 leading-relaxed">
+              Every branch has pediatric-certified staff, daily temperature checks, strict sanitization cycles, and tie-ups with nearby child hospitals.
+            </p>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-amber-200 hover:border-amber-400 shadow-sm hover:shadow-lg transition flex items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[30px]">directions_bus</span>
+</div>
+<div>
+<h4 class="text-lg font-black text-stone-900">GPS-Tracked AC Vans with Attendant</h4>
+<p class="text-xs text-stone-600 mt-1 leading-relaxed">
+              Doorstep pick-and-drop vans with speed governors, verified drivers, live WhatsApp GPS coordinates, and caring female attendants onboard.
+            </p>
+</div>
+</div>
+<!-- Feature 5 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-purple-200 hover:border-purple-400 shadow-sm hover:shadow-lg transition flex items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[30px]">toys</span>
+</div>
+<div>
+<h4 class="text-lg font-black text-stone-900">Indoor Soft Gym &amp; Splash Pool</h4>
+<p class="text-xs text-stone-600 mt-1 leading-relaxed">
+              Non-toxic foam tumble mats, ball pits, sensory sandpits, wooden role-play markets, and shallow supervised splash water play during summers.
+            </p>
+</div>
+</div>
+<!-- Feature 6 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-teal-200 hover:border-teal-400 shadow-sm hover:shadow-lg transition flex items-start gap-4">
+<div class="w-14 h-14 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[30px]">chat</span>
+</div>
+<div>
+<h4 class="text-lg font-black text-stone-900">Daily WhatsApp &amp; Mobile App Logs</h4>
+<p class="text-xs text-stone-600 mt-1 leading-relaxed">
+              Get timely photo updates of your child smiling, meal quantity consumed, nap duration, mood smileys, and teacher notes before you reach home.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. "GLIMPSES OF JOY" PRESCHOOL PHOTO GALLERY (FEATURING https://lh3.googleusercontent.com/aida/AEtjO1UlyIuUQMr3MEEjHWAllrsdF5Yms6-zG5OIqpqP6ofK7EBWgCwmM9f0Xfw5kXytpxZPsI-nJ8nR27Rr_Gvj2fI99t48AfsOObqDx1IafxrB2rx7mSxOQAzZiaDIwe9qJFo_qCYeZmyJYd4m82HvVn3D9iLbIjoBULcMY6otZ97dfEcA7YJBDqGk8T819VPXiS-_m9PVgWbRMmkUGpkwnEQ1kJ61dPuv-9o_QCD87zLo5jCIfyv9x-Yc_SY) -->
+<section class="py-14 md:py-20 bg-white relative" id="gallery">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 font-black text-xs uppercase tracking-wider mb-2">
+            📸 Real Classroom Moments
+          </span>
+<h2 class="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+            Glimpses of Joy: Life at Kids Care
+          </h2>
+<p class="text-stone-600 text-sm sm:text-base mt-1">
+            See our sunny, naturally lit classrooms, Montessori curiosity shelves, and joyful celebrations!
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<span class="px-3 py-1.5 rounded-full bg-amber-100 text-amber-900 font-bold text-xs">🎉 365 Days of Celebration</span>
+<a class="px-4 py-2 rounded-full bg-stone-900 hover:bg-stone-800 text-white font-extrabold text-xs" href="#admission-form">Book Campus Visit</a>
+</div>
+</div>
+<!-- Big Polaroid Style Gallery Showcase -->
+<div class="rounded-3xl bg-stone-50 border-4 border-dashed border-amber-300 p-3 pt-4 sm:p-4 md:p-6 shadow-xl relative overflow-hidden">
+<!-- Polaroid Pin Stickers -->
+<div class="hidden sm:block absolute top-2 left-6 z-20 px-3 py-1 bg-amber-200/90 text-amber-950 font-black text-[11px] rounded shadow-sm rotate-[-3deg] border border-amber-300">
+          📌 Our Daily Morning Discovery Circle
+        </div>
+<div class="hidden sm:block absolute top-2 right-6 z-20 px-3 py-1 bg-rose-200/90 text-rose-950 font-black text-[11px] rounded shadow-sm rotate-[3deg] border border-rose-300">
+          💛 Pure Smiles Every Day!
+        </div>
+<div class="relative w-full rounded-2xl overflow-hidden shadow-lg border-2 border-stone-200 group">
+<img loading="lazy" decoding="async" alt="Preschool children engaged in painting, block building, reading books with caring educator" class="w-full h-[320px] sm:h-[460px] lg:h-[540px] object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/AEtjO1UlyIuUQMr3MEEjHWAllrsdF5Yms6-zG5OIqpqP6ofK7EBWgCwmM9f0Xfw5kXytpxZPsI-nJ8nR27Rr_Gvj2fI99t48AfsOObqDx1IafxrB2rx7mSxOQAzZiaDIwe9qJFo_qCYeZmyJYd4m82HvVn3D9iLbIjoBULcMY6otZ97dfEcA7YJBDqGk8T819VPXiS-_m9PVgWbRMmkUGpkwnEQ1kJ61dPuv-9o_QCD87zLo5jCIfyv9x-Yc_SY">
+<!-- Gradient Scrim with Real Event Badges -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex flex-col justify-end p-4 md:p-8">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="px-3 py-1 rounded-full bg-rose-500 text-white font-bold text-xs shadow">🎨 Little Chef Day</span>
+<span class="px-3 py-1 rounded-full bg-amber-400 text-stone-950 font-bold text-xs shadow">👵 Grandparents Day</span>
+<span class="px-3 py-1 rounded-full bg-emerald-500 text-white font-bold text-xs shadow">🏆 Annual Sports Carnival</span>
+<span class="px-3 py-1 rounded-full bg-sky-500 text-white font-bold text-xs shadow">🏖️ Montessori Sandpit Fun</span>
+</div>
+<h3 class="text-xl md:text-2xl font-black text-white font-playful tracking-wide">
+              Sunlit classrooms, certified warm educators, and open-ended curiosity corners!
+            </h3>
+<p class="text-xs md:text-sm text-stone-200 mt-1 max-w-2xl font-medium">
+              Every day begins with circle songs, collaborative block engineering, gentle watercolor crafts, and nutritious garden snacks.
+            </p>
+</div>
+</div>
+<!-- Mini Strip of Highlights under the picture -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4">
+<div class="p-3 bg-white rounded-2xl border border-stone-200 flex items-center gap-2.5">
+<span class="text-xl">🪀</span>
+<div>
+<div class="text-xs font-bold text-stone-900">Wooden Toys</div>
+<div class="text-[10px] text-stone-500">Non-toxic child-safe</div>
+</div>
+</div>
+<div class="p-3 bg-white rounded-2xl border border-stone-200 flex items-center gap-2.5">
+<span class="text-xl">🌿</span>
+<div>
+<div class="text-xs font-bold text-stone-900">Indoor Greenery</div>
+<div class="text-[10px] text-stone-500">Pure clean air plants</div>
+</div>
+</div>
+<div class="p-3 bg-white rounded-2xl border border-stone-200 flex items-center gap-2.5">
+<span class="text-xl">📚</span>
+<div>
+<div class="text-xs font-bold text-stone-900">Library Nook</div>
+<div class="text-[10px] text-stone-500">500+ storybooks</div>
+</div>
+</div>
+<div class="p-3 bg-white rounded-2xl border border-stone-200 flex items-center gap-2.5">
+<span class="text-xl">🌈</span>
+<div>
+<div class="text-xs font-bold text-stone-900">Soft Rugs</div>
+<div class="text-[10px] text-stone-500">Anti-skid cushioned</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. REAL TESTIMONIALS FROM REAL MOTHERS & FATHERS -->
+<section class="py-14 md:py-20 bg-gradient-to-b from-amber-50/60 to-white border-t border-amber-200">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-100 text-amber-900 font-black text-xs uppercase tracking-wider mb-2 border border-amber-300">
+          💬 Words of Love
+        </span>
+<h2 class="text-3xl sm:text-4xl font-black text-stone-900 tracking-tight">
+          Heartwarming Reviews from Our Parents
+        </h2>
+<p class="text-stone-600 text-sm sm:text-base mt-2">
+          Read what mothers and fathers say about the love, care, and confidence their children discovered with us.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Review 1 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-amber-200 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-amber-500 mb-3">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-stone-700 text-xs sm:text-sm italic leading-relaxed mb-6 font-medium">
+              "Being a working mother, leaving my 2-year-old was gut-wrenching. But the live CCTV feed on the mobile app gave me so much peace of mind! Teacher Maya treats Reyansh like her own son. He started speaking in full sentences within 3 months!"
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-3 border-t border-stone-100">
+<div class="w-11 h-11 rounded-full bg-rose-100 border-2 border-rose-300 flex items-center justify-center font-bold text-rose-700 text-sm">
+              PS
+            </div>
+<div>
+<div class="font-bold text-xs text-stone-900">Pooja &amp; Sameer Sharma</div>
+<div class="text-[11px] text-stone-500">Parents of Reyansh (Playgroup, Koramangala Center)</div>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-emerald-200 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-emerald-500 mb-3">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-stone-700 text-xs sm:text-sm italic leading-relaxed mb-6 font-medium">
+              "The nutrition plan is exceptional! Our daughter was an extremely fussy eater who rejected greens. Here, eating warm khichdi with friends turned into a fun game. The Pentemind curriculum is genuine, not just marketing speak."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-3 border-t border-stone-100">
+<div class="w-11 h-11 rounded-full bg-emerald-100 border-2 border-emerald-300 flex items-center justify-center font-bold text-emerald-800 text-sm">
+              AM
+            </div>
+<div>
+<div class="font-bold text-xs text-stone-900">Ananya &amp; Dr. Mohan Rao</div>
+<div class="text-[11px] text-stone-500">Parents of Tara (Nursery, Hitec City Branch)</div>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="p-6 rounded-3xl bg-white border-2 border-sky-200 shadow-sm hover:shadow-xl transition flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-sky-500 mb-3">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-stone-700 text-xs sm:text-sm italic leading-relaxed mb-6 font-medium">
+              "Kavya passed her Grade 1 admissions interview at DPS with flying colors! Her reading fluency, stage presence from Annual Day, and manners were all honed at Kids Care Sr. KG. Best preschool decision we ever made."
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-3 border-t border-stone-100">
+<div class="w-11 h-11 rounded-full bg-sky-100 border-2 border-sky-300 flex items-center justify-center font-bold text-sky-800 text-sm">
+              VK
+            </div>
+<div>
+<div class="font-bold text-xs text-stone-900">Vikram &amp; Ritu Kapoor</div>
+<div class="text-[11px] text-stone-500">Parents of Kavya (Sr. KG Alumni, GK-II Center)</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. FOOTER WITH CENTER LOCATOR, TOLL FREE & FRANCHISE OPPORTUNITY -->
+<footer class="bg-stone-900 text-stone-300 pt-12 pb-8 border-t-4 border-amber-400">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<!-- Top Footer Banner: Franchise & Toll Free -->
+<div class="p-5 sm:p-6 rounded-3xl bg-stone-800 border border-stone-700 flex flex-col lg:flex-row items-center justify-between gap-6 mb-10 text-center lg:text-left">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-amber-400 text-stone-950 flex items-center justify-center font-bold text-2xl shrink-0">
+            🤝
+          </div>
+<div>
+<h4 class="text-lg font-bold text-white">Start a Kids Care Play School Franchise in Your City!</h4>
+<p class="text-xs text-stone-400 mt-0.5">High ROI, 100% curriculum setup support, teacher training, and pan-India marketing support.</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-3">
+<a class="px-5 py-2.5 rounded-full bg-amber-400 hover:bg-amber-500 text-stone-950 font-black text-xs transition" href="#admission-form">
+            Apply for Franchise
+          </a>
+<a class="px-5 py-2.5 rounded-full bg-stone-700 hover:bg-stone-600 text-white font-bold text-xs transition flex items-center gap-1.5" href="tel:18005437759">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span class="">1800-KIDS-CARE</span>
+</a>
+</div>
+</div>
+<!-- Footer Columns -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10 text-xs">
+<!-- Col 1: About & Motto -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<span class="font-extrabold text-2xl text-rose-500 font-playful">Kids</span>
+<span class="font-extrabold text-2xl text-amber-400 font-playful">Care</span>
+<span class="text-[11px] font-bold text-stone-400 uppercase tracking-wider">Play School</span>
+</div>
+<p class="text-stone-400 leading-relaxed">
+            India's premier early-childhood preschool &amp; daycare network, bringing joy, confidence, and cognitive foundation to thousands of toddlers every morning since 2012.
+          </p>
+<div class="flex flex-wrap items-center gap-2 mt-1">
+<span class="px-2.5 py-1 rounded-full bg-stone-800 text-emerald-400 font-bold text-[10px] border border-stone-700">★ ISO 9001:2015</span>
+<span class="px-2.5 py-1 rounded-full bg-stone-800 text-amber-400 font-bold text-[10px] border border-stone-700">★ ECA Accredited</span>
+</div>
+</div>
+<!-- Col 2: Programs & Curriculum -->
+<div class="flex flex-col gap-2">
+<h5 class="text-sm font-bold text-white uppercase tracking-wider mb-1">Our Programs</h5>
+<a class="hover:text-amber-400 transition" href="#programs">Playgroup Program (1.5 – 2.5 Yrs)</a>
+<a class="hover:text-amber-400 transition" href="#programs">Nursery Classes (2.5 – 3.5 Yrs)</a>
+<a class="hover:text-amber-400 transition" href="#programs">Junior KG Foundation (3.5 – 4.5 Yrs)</a>
+<a class="hover:text-amber-400 transition" href="#programs">Senior KG Graduation (4.5 – 6 Yrs)</a>
+<a class="hover:text-amber-400 transition" href="#programs">After-School Daycare &amp; Activity Hub</a>
+<a class="hover:text-amber-400 transition" href="#programs">Pentemind Curriculum Framework</a>
+</div>
+<!-- Col 3: Center Locator -->
+<div class="flex flex-col gap-2" id="branches">
+<h5 class="text-sm font-bold text-white uppercase tracking-wider mb-1">Find a Center</h5>
+<p class="text-stone-400">Select city to locate your nearest Kids Care play school branch:</p>
+<select class="w-full px-3 py-2 rounded-xl bg-stone-800 border border-stone-700 text-stone-200 text-xs outline-none focus:border-amber-400 font-medium">
+<option>Bengaluru (24 Centers)</option>
+<option>Hyderabad &amp; Secunderabad (18 Centers)</option>
+<option>Mumbai &amp; Navi Mumbai (22 Centers)</option>
+<option>Delhi NCR, Gurugram &amp; Noida (26 Centers)</option>
+<option>Pune (14 Centers)</option>
+<option>Chennai (12 Centers)</option>
+</select>
+<div class="flex items-center gap-1.5 text-amber-400 font-bold mt-1">
+<span class="material-symbols-outlined text-[16px]">pin_drop</span>
+<span class="">Over 120+ Centers Nationwide</span>
+</div>
+</div>
+<!-- Col 4: Safety & Parent Corner -->
+<div class="flex flex-col gap-2" id="parent-corner">
+<h5 class="text-sm font-bold text-white uppercase tracking-wider mb-1">Parent Portal &amp; Safety</h5>
+<a class="hover:text-amber-400 transition flex items-center gap-1" href="#"><span class="material-symbols-outlined text-[14px]">lock</span> Live CCTV Mobile App Login</a>
+<a class="hover:text-amber-400 transition" href="#">Download 2025–26 Fee Brochure (PDF)</a>
+<a class="hover:text-amber-400 transition" href="#">Monthly Healthy Snack Menu</a>
+<a class="hover:text-amber-400 transition" href="#">Health, Hygiene &amp; Sanitization Protocols</a>
+<a class="hover:text-amber-400 transition" href="#">School Transport &amp; Van Routes</a>
+<div class="mt-2 text-stone-400">
+            Admissions Email: <span class="text-white font-bold break-all">admissions@kidscareplayschool.com</span>
+</div>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="pt-6 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-stone-500">
+<p class="">© 2025 Kids Care Play School &amp; Daycare Chain. All Rights Reserved. Loving every child, every single day.</p>
+<div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+<a class="hover:text-stone-300 transition" href="#">Privacy Policy</a>
+<a class="hover:text-stone-300 transition" href="#">Admission Terms</a>
+<a class="hover:text-stone-300 transition" href="#">Safety Guidelines</a>
+<a class="text-amber-400 font-bold hover:underline" href="#admission-form">Book Free Trial Class</a>
+</div>
+</div>
+</div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menu-btn');
+    var menu = document.getElementById('mobile-menu');
+    var icon = document.getElementById('menu-icon');
+    if (!btn || !menu) return;
+    function setOpen(open) {
+      menu.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      icon.textContent = open ? 'close' : 'menu';
+    }
+    btn.addEventListener('click', function () { setOpen(!menu.classList.contains('open')); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    window.addEventListener('resize', function () { if (window.innerWidth >= 1024) setOpen(false); });
+  })();
+</script>
+</body></html>
