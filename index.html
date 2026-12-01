@@ -106,6 +106,13 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
     }
+
+    /* ===== LANGUAGE SWITCH ===== */
+    #lang-switch .lang-opt { min-width: 2.25rem; height: 2rem; padding: 0 .65rem; border-radius: 9999px; color: #44403c; transition: background .2s, color .2s, box-shadow .2s; cursor: pointer; line-height: 1; }
+    #lang-switch .lang-opt:hover { background: #fde68a; }
+    #lang-switch .lang-opt[aria-pressed="true"] { background: linear-gradient(to right, #f43f5e, #f59e0b); color: #fff; box-shadow: 0 2px 6px rgba(244,63,94,.35); }
+    #lang-switch .lang-opt:focus-visible { outline: 2px solid #0284c7; outline-offset: 2px; }
+    @media (max-width: 389px) { #lang-switch .lang-opt { min-width: 1.9rem; padding: 0 .45rem; } }
   </style>
 </head>
 <body class="bg-[#fffdf8] font-body-md text-on-surface antialiased overflow-x-hidden selection:bg-amber-200 selection:text-amber-900">
@@ -150,7 +157,12 @@
 </nav>
 <!-- Action Buttons -->
 <div class="flex items-center gap-2 shrink-0">
-
+<!-- Language switch: English / Bahasa Indonesia -->
+<div aria-label="Language" class="inline-flex items-center rounded-full bg-amber-50 border border-amber-200 p-0.5 text-[11px] sm:text-xs font-extrabold shadow-sm shrink-0" id="lang-switch" role="group">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-amber-600 pl-1.5 pr-0.5 hidden sm:inline">language</span>
+<button aria-pressed="true" class="lang-opt" data-lang="en" title="English" type="button">EN</button>
+<button aria-pressed="false" class="lang-opt" data-lang="id" title="Bahasa Indonesia" type="button">ID</button>
+</div>
 <a class="inline-flex items-center gap-1.5 px-3.5 sm:px-5 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-amber-500 hover:from-rose-600 hover:to-orange-500 text-white font-extrabold text-xs md:text-sm shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0" href="#admission-form">
 <span class="material-symbols-outlined text-[18px] hidden min-[400px]:inline">edit_note</span>
 <span class="hidden sm:inline">Admission Enquiry</span>
@@ -1204,12 +1216,282 @@
     function setOpen(open) {
       menu.classList.toggle('open', open);
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      var tr = window.i18nT || function (s) { return s; };
+      btn.setAttribute('aria-label', tr(open ? 'Close menu' : 'Open menu'));
       icon.textContent = open ? 'close' : 'menu';
     }
     btn.addEventListener('click', function () { setOpen(!menu.classList.contains('open')); });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
     window.addEventListener('resize', function () { if (window.innerWidth >= 1024) setOpen(false); });
   })();
+</script>
+
+<script>
+/* ===== EN / ID language switch =====
+   English text stays in the HTML as the source of truth. Indonesian strings live in the
+   dictionary below, keyed by the exact English text. To change a translation, edit the value.
+   To translate new text you add to the page, add a  'English text': 'Teks Indonesia'  line. */
+(function () {
+  var ID = {
+    "Kids Care Play School - Joyful Early Learning & Daycare": "Kids Care Play School - Pembelajaran Dini yang Menyenangkan & Penitipan Anak",
+    "Daycare & Activity": "Penitipan & Aktivitas",
+    "Home": "Beranda",
+    "About Us": "Tentang Kami",
+    "Programs": "Program",
+    "Why Kids Care": "Mengapa Kids Care",
+    "Glimpses of Joy": "Potret Keceriaan",
+    "Parent Corner": "Pojok Orang Tua",
+    "Admission Enquiry": "Tanya Pendaftaran",
+    "Enquire": "Tanya",
+    "🏠 Home": "🏠 Beranda",
+    "🧸 About Us": "🧸 Tentang Kami",
+    "🎒 Programs": "🎒 Program",
+    "🛡️ Why Kids Care": "🛡️ Mengapa Kids Care",
+    "📸 Glimpses of Joy": "📸 Potret Keceriaan",
+    "👨‍👩‍👧 Parent Corner": "👨‍👩‍👧 Pojok Orang Tua",
+    "🏆 India's Most Loved Preschool Chain": "🏆 Jaringan Prasekolah Paling Dicintai di India",
+    "🎈 Pentemind Play-Way Curriculum": "🎈 Kurikulum Play-Way Pentemind",
+    "🛡️ Safe, Child-Friendly & CCTV Secured": "🛡️ Aman, Ramah Anak & Diawasi CCTV",
+    "Welcome to": "Selamat Datang di",
+    "Where Learning is Fun & Joyful! 🌈": "Tempat Belajar Itu Seru & Menyenangkan! 🌈",
+    "Empowering curious toddlers & preschoolers (Ages 1.5 to 6 years) with holistic early-learning, warm caring teachers, experiential learning corners, stage confidence, and joyful friendships.": "Membekali balita & anak prasekolah yang penuh rasa ingin tahu (usia 1,5 hingga 6 tahun) dengan pembelajaran dini yang menyeluruh, guru yang hangat dan penyayang, sudut belajar berbasis pengalaman, percaya diri tampil di panggung, serta persahabatan yang menggembirakan.",
+    "🎓 Enquire for Admission": "🎓 Tanya Pendaftaran",
+    "🏫 Virtual Campus Tour": "🏫 Tur Kampus Virtual",
+    "Meet Our Joyful Campus Friends: Barnaby Panda, Tejas Tiger & Gappu Giraffe!": "Kenali Teman-Teman Ceria Kampus Kami: Barnaby Panda, Tejas Harimau & Gappu Jerapah!",
+    "Interactive Mascot Club": "Klub Maskot Interaktif",
+    "🎨 Fun Rhymes & Storytelling": "🎨 Lagu Anak & Mendongeng yang Seru",
+    "🧩 Montessori Sensorial Discovery": "🧩 Eksplorasi Sensorik Montessori",
+    "🌟 Stage Confidence Daily": "🌟 Percaya Diri Tampil Setiap Hari",
+    "🔥 Seats Filling Fast!": "🔥 Kursi Cepat Terisi!",
+    "Admissions Open 2025–26": "Pendaftaran Dibuka 2025–26",
+    "Quick Admission Enquiry": "Formulir Pendaftaran Cepat",
+    "Fill the simple 1-minute form to schedule a campus walk & receive curriculum kit fee structure.": "Isi formulir singkat 1 menit untuk menjadwalkan kunjungan ke sekolah & menerima rincian biaya paket kurikulum.",
+    "Thank you! Center head will call within 2 hours to confirm your free trial pass.": "Terima kasih! Kepala cabang akan menelepon Anda dalam 2 jam untuk mengonfirmasi tiket uji coba gratis Anda.",
+    "Child's Full Name *": "Nama Lengkap Anak *",
+    "Child's Age / DOB *": "Usia / Tanggal Lahir Anak *",
+    "Select Program *": "Pilih Program *",
+    "Choose Class": "Pilih Kelas",
+    "Playgroup (1.5 - 2.5 yrs)": "Playgroup (1,5 - 2,5 thn)",
+    "Nursery (2.5 - 3.5 yrs)": "Nursery (2,5 - 3,5 thn)",
+    "Junior KG (3.5 - 4.5 yrs)": "Junior KG (3,5 - 4,5 thn)",
+    "Senior KG (4.5 - 6 yrs)": "Senior KG (4,5 - 6 thn)",
+    "After-School Daycare Hub": "Penitipan Anak Sepulang Sekolah",
+    "Parent's WhatsApp / Mobile Number *": "Nomor WhatsApp / HP Orang Tua *",
+    "Nearest City / Branch *": "Kota / Cabang Terdekat *",
+    "Select Nearest Center": "Pilih Cabang Terdekat",
+    "Submit Admission Enquiry": "Kirim Pertanyaan Pendaftaran",
+    "100% Free Trial Pass": "Tiket Uji Coba 100% Gratis",
+    "No Spam Guarantee": "Dijamin Tanpa Spam",
+    "Instant WhatsApp PDF": "PDF Instan via WhatsApp",
+    "Happy Children Graduated": "Anak-Anak Bahagia Telah Lulus",
+    "Centers Across 28 Cities": "Cabang di 28 Kota",
+    "Loving Teacher-Student Ratio": "Rasio Guru-Murid yang Penuh Perhatian",
+    "Montessori & Play-Way Certified": "Tersertifikasi Montessori & Play-Way",
+    "🌱 Age-Appropriate Learning Journeys": "🌱 Perjalanan Belajar Sesuai Usia",
+    "Nurturing Programs Designed for Every Phase": "Program Penuh Kasih yang Dirancang untuk Setiap Tahap",
+    "Inspired by Pentemind & Play-Way methodology to develop cognitive, social-emotional, physical, linguistic, and creative intelligences in every child.": "Terinspirasi dari metodologi Pentemind & Play-Way untuk mengembangkan kecerdasan kognitif, sosial-emosional, fisik, bahasa, dan kreatif pada setiap anak.",
+    "1.5 – 2.5 Yrs": "1,5 – 2,5 Thn",
+    "2.5 – 3.5 Yrs": "2,5 – 3,5 Thn",
+    "3.5 – 4.5 Yrs": "3,5 – 4,5 Thn",
+    "4.5 – 6.0 Yrs": "4,5 – 6,0 Thn",
+    "Stage 01": "Tahap 01",
+    "Stage 02": "Tahap 02",
+    "Stage 03": "Tahap 03",
+    "Stage 04": "Tahap 04",
+    "Gentle separation support, sensory stimulation, rhythmic nursery rhymes & initial motor coordination.": "Dukungan lembut saat berpisah dari orang tua, stimulasi sensorik, lagu anak berirama & koordinasi motorik awal.",
+    "Tactile & messy sensory bins": "Kotak sensorik raba & bermain kotor",
+    "Musical balance & rhymes": "Keseimbangan lewat musik & lagu anak",
+    "Potty & gentle routine training": "Latihan toilet & rutinitas dengan lembut",
+    "1:4 Nanny & Teacher pampering": "Perhatian penuh pengasuh & guru 1:4",
+    "Enquire for Playgroup": "Tanya Playgroup",
+    "Conversational expansion, phonics fun, colors & shapes, clay sculpting, and cheerful cooperative playtime.": "Pengembangan percakapan, fonik yang seru, warna & bentuk, membentuk tanah liat, serta bermain bersama yang ceria.",
+    "Early jolly phonics & letters": "Fonik ceria & pengenalan huruf dini",
+    "Color mixing & clay modeling": "Mencampur warna & membuat model tanah liat",
+    "Daily dramatic puppet play": "Drama boneka setiap hari",
+    "Social sharing & table manners": "Berbagi & sopan santun di meja makan",
+    "Enquire for Nursery": "Tanya Nursery",
+    "Foundational handwriting, math puzzles, nature exploration labs, bilingual story building & public speaking.": "Dasar menulis tangan, teka-teki matematika, laboratorium eksplorasi alam, menyusun cerita dwibahasa & berbicara di depan umum.",
+    "Number sequencing & pre-math": "Urutan angka & pra-matematika",
+    "Botanical gardening & insects": "Berkebun tanaman & mengenal serangga",
+    "Sight words & cursive tracing": "Kata-kata dasar & menelusuri tulisan sambung",
+    "Show-and-Tell stage mic talk": "Bercerita di depan kelas dengan mikrofon",
+    "Enquire for Jr. KG": "Tanya Jr. KG",
+    "Comprehensive school-readiness, fluent reader skills, STEM curiosity, critical thinking and school entrance mock interviews.": "Kesiapan sekolah yang menyeluruh, kemampuan membaca lancar, rasa ingin tahu STEM, berpikir kritis & simulasi wawancara masuk sekolah.",
+    "Formal grade 1 school entrance prep": "Persiapan resmi masuk kelas 1 SD",
+    "Independent reader chapter books": "Buku bab untuk membaca mandiri",
+    "Scientific inquiry experiments": "Eksperimen penyelidikan ilmiah",
+    "Coding logic & team robotics kits": "Logika koding & kit robotik tim",
+    "Enquire for Sr. KG": "Tanya Sr. KG",
+    "Looking for Extended Daycare & Activity Hub? (12 PM - 7 PM)": "Mencari Penitipan Anak & Pusat Aktivitas Perpanjangan? (12.00 - 19.00)",
+    "Safe afternoon nap pods, healthy evening snacks, homework assistance & joyful music classes for working parents.": "Area tidur siang yang aman, camilan sore yang sehat, bantuan PR & kelas musik yang menyenangkan untuk orang tua yang bekerja.",
+    "Explore Daycare Facilities": "Lihat Fasilitas Penitipan Anak",
+    "🧸 Child Safety & Care First": "🧸 Keselamatan & Perawatan Anak Nomor Satu",
+    "Why Families Entrust Us with Their Little World": "Mengapa Keluarga Mempercayakan Dunia Kecil Mereka kepada Kami",
+    "From GPS-tracked school vans to nutritionist meals and live classroom CCTV, our centers are built like a loving second home.": "Mulai dari van sekolah berpelacak GPS, makanan dari ahli gizi, hingga CCTV kelas langsung, cabang kami dibangun seperti rumah kedua yang penuh kasih.",
+    "Live CCTV Parent Streaming": "Siaran CCTV Langsung untuk Orang Tua",
+    "Enrolled parents get secure, password-protected app access to view real-time classroom, dining, and play area feeds during school hours.": "Orang tua murid mendapat akses aplikasi yang aman dan dilindungi kata sandi untuk melihat siaran langsung ruang kelas, ruang makan, dan area bermain selama jam sekolah.",
+    "Fresh Nutritious Warm Meals": "Makanan Hangat Segar & Bergizi",
+    "Curated by pediatric nutritionists: hot khichdi, whole fruit platters, ragi idlis & milk smoothies. 100% vegetarian, clean and hygienic.": "Disusun oleh ahli gizi anak: khichdi hangat, piring buah segar, idli ragi & smoothie susu. 100% vegetarian, bersih, dan higienis.",
+    "Pediatric First Aid & Nurse": "P3K Anak & Perawat",
+    "Every branch has pediatric-certified staff, daily temperature checks, strict sanitization cycles, and tie-ups with nearby child hospitals.": "Setiap cabang memiliki staf bersertifikat pediatrik, pengecekan suhu harian, siklus sanitasi yang ketat, dan kerja sama dengan rumah sakit anak terdekat.",
+    "GPS-Tracked AC Vans with Attendant": "Van Ber-AC Berpelacak GPS dengan Pendamping",
+    "Doorstep pick-and-drop vans with speed governors, verified drivers, live WhatsApp GPS coordinates, and caring female attendants onboard.": "Antar-jemput van sampai depan rumah dengan pembatas kecepatan, sopir terverifikasi, koordinat GPS langsung via WhatsApp, dan pendamping perempuan yang penyayang di dalam van.",
+    "Indoor Soft Gym & Splash Pool": "Soft Gym Indoor & Kolam Bermain Air",
+    "Non-toxic foam tumble mats, ball pits, sensory sandpits, wooden role-play markets, and shallow supervised splash water play during summers.": "Matras busa tidak beracun, kolam bola, bak pasir sensorik, pasar mainan kayu untuk bermain peran, dan bermain air dangkal dengan pengawasan saat musim panas.",
+    "Daily WhatsApp & Mobile App Logs": "Laporan Harian via WhatsApp & Aplikasi",
+    "Get timely photo updates of your child smiling, meal quantity consumed, nap duration, mood smileys, and teacher notes before you reach home.": "Terima foto terkini si kecil yang tersenyum, jumlah makanan yang dimakan, durasi tidur siang, emoji suasana hati, dan catatan guru sebelum Anda sampai di rumah.",
+    "📸 Real Classroom Moments": "📸 Momen Nyata di Kelas",
+    "Glimpses of Joy: Life at Kids Care": "Potret Keceriaan: Kehidupan di Kids Care",
+    "See our sunny, naturally lit classrooms, Montessori curiosity shelves, and joyful celebrations!": "Lihat ruang kelas kami yang cerah dan terang alami, rak rasa ingin tahu Montessori, dan perayaan yang penuh keceriaan!",
+    "🎉 365 Days of Celebration": "🎉 365 Hari Penuh Perayaan",
+    "Book Campus Visit": "Jadwalkan Kunjungan",
+    "📌 Our Daily Morning Discovery Circle": "📌 Lingkaran Penemuan Pagi Kami",
+    "💛 Pure Smiles Every Day!": "💛 Senyum Tulus Setiap Hari!",
+    "🎨 Little Chef Day": "🎨 Hari Koki Cilik",
+    "👵 Grandparents Day": "👵 Hari Kakek-Nenek",
+    "🏆 Annual Sports Carnival": "🏆 Karnaval Olahraga Tahunan",
+    "🏖️ Montessori Sandpit Fun": "🏖️ Serunya Bak Pasir Montessori",
+    "Sunlit classrooms, certified warm educators, and open-ended curiosity corners!": "Ruang kelas yang terang, pendidik bersertifikat yang hangat, dan sudut rasa ingin tahu yang terbuka!",
+    "Every day begins with circle songs, collaborative block engineering, gentle watercolor crafts, and nutritious garden snacks.": "Setiap hari dimulai dengan lagu lingkaran, membangun balok bersama, kerajinan cat air yang lembut, dan camilan sehat dari kebun.",
+    "Wooden Toys": "Mainan Kayu",
+    "Non-toxic child-safe": "Tidak beracun, aman untuk anak",
+    "Indoor Greenery": "Tanaman Dalam Ruangan",
+    "Pure clean air plants": "Tanaman pembersih udara",
+    "Library Nook": "Pojok Perpustakaan",
+    "500+ storybooks": "500+ buku cerita",
+    "Soft Rugs": "Karpet Lembut",
+    "Anti-skid cushioned": "Anti-selip & empuk",
+    "💬 Words of Love": "💬 Kata-Kata Penuh Cinta",
+    "Heartwarming Reviews from Our Parents": "Ulasan Mengharukan dari Orang Tua Kami",
+    "Read what mothers and fathers say about the love, care, and confidence their children discovered with us.": "Baca apa kata para ibu dan ayah tentang cinta, perhatian, dan rasa percaya diri yang ditemukan anak-anak mereka bersama kami.",
+    "\"Being a working mother, leaving my 2-year-old was gut-wrenching. But the live CCTV feed on the mobile app gave me so much peace of mind! Teacher Maya treats Reyansh like her own son. He started speaking in full sentences within 3 months!\"": "\"Sebagai ibu bekerja, meninggalkan anak saya yang berusia 2 tahun terasa sangat berat. Tapi siaran CCTV langsung di aplikasi memberi saya ketenangan! Bu Guru Maya memperlakukan Reyansh seperti anaknya sendiri. Dalam 3 bulan, dia sudah bisa berbicara dengan kalimat lengkap!\"",
+    "Parents of Reyansh (Playgroup, Koramangala Center)": "Orang tua Reyansh (Playgroup, Cabang Koramangala)",
+    "\"The nutrition plan is exceptional! Our daughter was an extremely fussy eater who rejected greens. Here, eating warm khichdi with friends turned into a fun game. The Pentemind curriculum is genuine, not just marketing speak.\"": "\"Rencana gizinya luar biasa! Putri kami sangat pilih-pilih makanan dan menolak sayuran hijau. Di sini, makan khichdi hangat bersama teman-teman jadi permainan yang seru. Kurikulum Pentemind-nya asli, bukan sekadar omongan pemasaran.\"",
+    "Parents of Tara (Nursery, Hitec City Branch)": "Orang tua Tara (Nursery, Cabang Hitec City)",
+    "\"Kavya passed her Grade 1 admissions interview at DPS with flying colors! Her reading fluency, stage presence from Annual Day, and manners were all honed at Kids Care Sr. KG. Best preschool decision we ever made.\"": "\"Kavya lolos wawancara penerimaan kelas 1 di DPS dengan nilai gemilang! Kelancaran membacanya, kepercayaan diri tampil di Hari Tahunan, dan sopan santunnya semua diasah di Kids Care Sr. KG. Keputusan prasekolah terbaik yang pernah kami buat.\"",
+    "Parents of Kavya (Sr. KG Alumni, GK-II Center)": "Orang tua Kavya (Alumni Sr. KG, Cabang GK-II)",
+    "Start a Kids Care Play School Franchise in Your City!": "Buka Waralaba Kids Care Play School di Kota Anda!",
+    "High ROI, 100% curriculum setup support, teacher training, and pan-India marketing support.": "ROI tinggi, dukungan penyiapan kurikulum 100%, pelatihan guru, dan dukungan pemasaran di seluruh India.",
+    "Apply for Franchise": "Daftar Waralaba",
+    "India's premier early-childhood preschool & daycare network, bringing joy, confidence, and cognitive foundation to thousands of toddlers every morning since 2012.": "Jaringan prasekolah & penitipan anak usia dini terkemuka di India, yang menghadirkan keceriaan, rasa percaya diri, dan fondasi kognitif bagi ribuan balita setiap pagi sejak 2012.",
+    "★ ECA Accredited": "★ Terakreditasi ECA",
+    "Our Programs": "Program Kami",
+    "Playgroup Program (1.5 – 2.5 Yrs)": "Program Playgroup (1,5 – 2,5 Thn)",
+    "Nursery Classes (2.5 – 3.5 Yrs)": "Kelas Nursery (2,5 – 3,5 Thn)",
+    "Junior KG Foundation (3.5 – 4.5 Yrs)": "Dasar Junior KG (3,5 – 4,5 Thn)",
+    "Senior KG Graduation (4.5 – 6 Yrs)": "Kelulusan Senior KG (4,5 – 6 Thn)",
+    "After-School Daycare & Activity Hub": "Penitipan Anak & Pusat Aktivitas Sepulang Sekolah",
+    "Pentemind Curriculum Framework": "Kerangka Kurikulum Pentemind",
+    "Find a Center": "Cari Cabang",
+    "Select city to locate your nearest Kids Care play school branch:": "Pilih kota untuk menemukan cabang Kids Care play school terdekat:",
+    "Bengaluru (24 Centers)": "Bengaluru (24 Cabang)",
+    "Hyderabad & Secunderabad (18 Centers)": "Hyderabad & Secunderabad (18 Cabang)",
+    "Mumbai & Navi Mumbai (22 Centers)": "Mumbai & Navi Mumbai (22 Cabang)",
+    "Delhi NCR, Gurugram & Noida (26 Centers)": "Delhi NCR, Gurugram & Noida (26 Cabang)",
+    "Pune (14 Centers)": "Pune (14 Cabang)",
+    "Chennai (12 Centers)": "Chennai (12 Cabang)",
+    "Over 120+ Centers Nationwide": "Lebih dari 120 Cabang di Seluruh India",
+    "Parent Portal & Safety": "Portal Orang Tua & Keselamatan",
+    "Live CCTV Mobile App Login": "Masuk Aplikasi CCTV Langsung",
+    "Download 2025–26 Fee Brochure (PDF)": "Unduh Brosur Biaya 2025–26 (PDF)",
+    "Monthly Healthy Snack Menu": "Menu Camilan Sehat Bulanan",
+    "Health, Hygiene & Sanitization Protocols": "Protokol Kesehatan, Kebersihan & Sanitasi",
+    "School Transport & Van Routes": "Transportasi Sekolah & Rute Van",
+    "Admissions Email:": "Email Pendaftaran:",
+    "© 2025 Kids Care Play School & Daycare Chain. All Rights Reserved. Loving every child, every single day.": "© 2025 Kids Care Play School & Daycare Chain. Hak Cipta Dilindungi. Menyayangi setiap anak, setiap hari.",
+    "Privacy Policy": "Kebijakan Privasi",
+    "Admission Terms": "Ketentuan Pendaftaran",
+    "Safety Guidelines": "Pedoman Keselamatan",
+    "Book Free Trial Class": "Pesan Kelas Uji Coba Gratis",
+    "Open menu": "Buka menu",
+    "Close menu": "Tutup menu",
+    "e.g. Aarav Sharma / Ananya Verma": "mis. Aarav Sharma / Ananya Verma",
+    "e.g. 2.5 Years / 15-Jun-22": "mis. 2,5 Tahun / 15-Jun-22",
+    "Preschool children engaged in painting, block building, reading books with caring educator": "Anak-anak prasekolah sedang melukis, menyusun balok, dan membaca buku bersama pendidik yang penyayang"
+};
+
+  var STORAGE_KEY = 'site-lang';
+  var lang = 'en';
+  var textEntries = [];   // { node, orig, key }
+  var attrEntries = [];   // { el, attr, orig }
+
+  var norm = function (s) { return s.replace(/\s+/g, ' ').trim(); };
+
+  function safeGet() { try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; } }
+  function safeSet(v) { try { localStorage.setItem(STORAGE_KEY, v); } catch (e) {} }
+
+  // Collect every translatable text node once
+  function collect() {
+    var walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        var p = n.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        if (p.closest('script, style, svg, noscript, .material-symbols-outlined, #lang-switch')) return NodeFilter.FILTER_REJECT;
+        var key = norm(n.data);
+        return key && Object.prototype.hasOwnProperty.call(ID, key) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    var n;
+    while ((n = walker.nextNode())) textEntries.push({ node: n, orig: n.data, key: norm(n.data) });
+
+    ['placeholder', 'alt'].forEach(function (attr) {
+      document.querySelectorAll('[' + attr + ']').forEach(function (el) {
+        var v = norm(el.getAttribute(attr));
+        if (Object.prototype.hasOwnProperty.call(ID, v)) attrEntries.push({ el: el, attr: attr, orig: el.getAttribute(attr), key: v });
+      });
+    });
+  }
+
+  // Used by the mobile-menu script for its aria-label
+  window.i18nT = function (s) { return lang === 'id' && ID[s] ? ID[s] : s; };
+
+  function apply(next) {
+    lang = next;
+    textEntries.forEach(function (e) {
+      if (lang === 'id') {
+        var lead = e.orig.match(/^\s*/)[0], trail = e.orig.match(/\s*$/)[0];
+        e.node.data = lead + ID[e.key] + trail;
+      } else {
+        e.node.data = e.orig;
+      }
+    });
+    attrEntries.forEach(function (e) {
+      e.el.setAttribute(e.attr, lang === 'id' ? ID[e.key] : e.orig);
+    });
+
+    document.documentElement.lang = lang;
+
+    var group = document.getElementById('lang-switch');
+    if (group) {
+      group.setAttribute('aria-label', lang === 'id' ? 'Bahasa' : 'Language');
+      group.querySelectorAll('.lang-opt').forEach(function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+      });
+    }
+    var menuBtn = document.getElementById('menu-btn');
+    if (menuBtn) {
+      menuBtn.setAttribute('aria-label', window.i18nT(menuBtn.getAttribute('aria-expanded') === 'true' ? 'Close menu' : 'Open menu'));
+    }
+  }
+
+  function init() {
+    collect();
+    var q = null;
+    try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+    var start = (q === 'id' || q === 'en') ? q : (safeGet() === 'id' ? 'id' : 'en');
+    if (start === 'id') apply('id');
+
+    document.querySelectorAll('#lang-switch .lang-opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var next = b.getAttribute('data-lang');
+        if (next === lang) return;
+        apply(next);
+        safeSet(next);
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
 </script>
 </body></html>
